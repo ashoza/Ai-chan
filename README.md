@@ -1,10 +1,10 @@
-# 🎀 Ai-chan Discord Bot
+# Ai-chan Discord Bot
 
 A fully-featured Discord bot themed around miHoYo's game universe (Genshin Impact, Honkai Impact, etc.) with Ai-chan's cheerful personality!
 
-## ✨ Features
+## Features
 
-### 🎮 Fun Commands
+### Fun Commands
 - **`/hello`** - Get a warm greeting from Ai-chan!
 - **`/gacha`** - Roll the miHoYo-style gacha system with realistic rates (0.6% 5-star!)
 - **`/element`** - Discover your Genshin Impact element (Pyro, Hydro, Electro, etc.)
@@ -13,18 +13,18 @@ A fully-featured Discord bot themed around miHoYo's game universe (Genshin Impac
 - **`/daily`** - Claim your daily login rewards
 - **`/quote`** - Get inspiring quotes from miHoYo characters
 
-### ⚙️ Utility Commands
+### Utility Commands
 - **`/stats`** - View detailed server statistics (Admin only)
 - **`/help`** - Display all available commands
 
-### 🌟 Special Features
+### Special Features
 - **Welcome Messages** - Greets new members with miHoYo-themed embeds
 - **Beautiful Embeds** - All responses use color-coded, themed embeds
 - **Ai-chan Personality** - Cheerful responses with "Captain" references
 - **Realistic Gacha** - Gacha rates mirror miHoYo's actual rates
 - **Auto Status** - Shows "Playing in the miHoYo Universe"
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -36,9 +36,9 @@ A fully-featured Discord bot themed around miHoYo's game universe (Genshin Impac
 2. Click "New Application" and name it "Ai-chan"
 3. Go to the "Bot" tab and click "Add Bot"
 4. Enable these **Privileged Gateway Intents**:
-   - ✅ Presence Intent
-   - ✅ Server Members Intent
-   - ✅ Message Content Intent
+   - Presence Intent
+   - Server Members Intent
+   - Message Content Intent
 5. Copy your bot token (keep it secret!)
 
 ### Step 2: Install Dependencies
@@ -75,14 +75,14 @@ TOKEN = os.getenv('DISCORD_TOKEN')
 ### Step 4: Invite Bot to Server
 1. Go to "OAuth2" → "URL Generator" in Discord Developer Portal
 2. Select scopes:
-   - ✅ `bot`
-   - ✅ `applications.commands`
+   - `bot`
+   - `applications.commands`
 3. Select bot permissions:
-   - ✅ Send Messages
-   - ✅ Embed Links
-   - ✅ Read Message History
-   - ✅ Use Slash Commands
-   - ✅ Manage Messages (optional)
+   - Send Messages
+   - Embed Links
+   - Read Message History
+   - Use Slash Commands
+   - Manage Messages (optional)
 4. Copy the generated URL and open it in your browser
 5. Select your server and authorize
 
@@ -99,7 +99,7 @@ Connected to 1 servers
 Synced 9 command(s)
 ```
 
-## 🎨 Customization
+##  Customization
 
 ### Add More Quotes
 Edit the `quotes` list in the `/quote` command:
@@ -125,7 +125,7 @@ async def yourcommand(interaction: discord.Interaction):
     await interaction.response.send_message("Response here!")
 ```
 
-## 🎀 Commands Reference
+## Commands Reference
 
 | Command | Description | Permissions |
 |---------|-------------|-------------|
@@ -139,7 +139,7 @@ async def yourcommand(interaction: discord.Interaction):
 | `/stats` | Server statistics | Admin |
 | `/help` | Command list | Everyone |
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Bot doesn't respond to commands
 - Make sure slash commands are synced (wait a few minutes after starting)
@@ -156,11 +156,11 @@ async def yourcommand(interaction: discord.Interaction):
 - Try kicking and re-inviting the bot
 - Use `await bot.tree.sync()` to force sync
 
-## 📝 License
+## License
 
 This bot is provided as-is for educational and entertainment purposes. miHoYo, Genshin Impact, and Honkai Impact are trademarks of miHoYo/HoYoverse.
 
-## 💙 Credits
+## Credits
 
 Created with love for the miHoYo community! Ai-chan says: "Captain, thank you for using this bot! ⚡"
 
